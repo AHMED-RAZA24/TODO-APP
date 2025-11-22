@@ -1,0 +1,24 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: black;
+}
+.button{
+    border: 0px solid white;
+    background-color: black;
+    display: block;
+    padding-top: 30px;
+}
+.button :hover{
+    font-size: 30px;
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+    cursor: pointer;
+}
+.button h1 a{
+    text-decoration: none;
+    color: whitesmoke;
+}

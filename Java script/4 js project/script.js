@@ -1,0 +1,1 @@
+alert("Rule for naming JS variables\N\N\N\NVariablenames can onlycontain , numbers, _ , For example : Smy_1stVariable\nVariable must begin wuth a letter,S or_. For example : Sname,_name or name\nVariable names are case sensative\nVariable names should not be JS keywords")

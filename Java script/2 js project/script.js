@@ -1,0 +1,8 @@
+alert("Ahemd Raza")
+alert("13 years old")
+alert("Certified Mobile Application Development")
+alert("pizza\npizz\npiz\npi\np")
+alert("My email adddress is Ahmedrazashoaib@gmail.com")
+alert("I am trying to learn from The book a  smarter \nway to learn javascript")
+alert("Yah! I can write HTML contemt through Javascript")
+alert("“▬▬▬▬▬▬▬▬▬ஜ۩۞۩ஜ▬▬▬▬▬▬▬▬▬”")

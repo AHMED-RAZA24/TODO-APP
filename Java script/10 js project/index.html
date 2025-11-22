@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ur">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Date Input Example</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica", Arial;
+      padding: 40px;
+      background: #f7f7fb;
+      color: #111827;
+      direction: rtl; /* Urdu reading direction */
+    }
+    .card {
+      max-width: 520px;
+      margin: 0 auto;
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(17,24,39,0.06);
+    }
+    label { display:block; margin-bottom:8px; font-weight:600; }
+    input[type="date"]{
+      width:100%;
+      padding:10px 12px;
+      font-size:16px;
+      border-radius:8px;
+      border:1px solid #d1d5db;
+    }
+    .output {
+      margin-top:18px;
+      padding:12px;
+      background:#f1f5f9;
+      border-radius:8px;
+      font-size:15px;
+    }
+    .small { font-size:13px; color:#374151; margin-top:6px; }
+    .btn{
+      margin-top:12px;
+      padding:10px 14px;
+      border-radius:8px;
+      border:0;
+      cursor:pointer;
+      font-weight:600;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2></h2>
+    <p class="small"></p>
+
+    <label for="dateInput"></label>
+    <input id="dateInput" type="date" />
+
+    <button id="clearBtn" class="btn"></button>
+
+    <div id="output" class="output" aria-live="polite">
+    </div>
+  </div>
+
+  <script>
+    // Elements
+    const dateInput = document.getElementById('dateInput');
+    const output = document.getElementById('output');
+    const clearBtn = document.getElementById('clearBtn');
+
+    // Helper to convert month number to Urdu month name (simple array)
+    const urduMonths = [
+    ];
+
+    function displayDate(value) {
+      if (!value) {
+        output.textContent = "";
+        return;
+      }
+
+      // value format: "YYYY-MM-DD"
+      const parts = value.split('-');
+      if (parts.length !== 3) {
+        output.textContent = ": " + value;
+        return;
+      }
+
+      const year = parts[0];
+      const monthIndex = parseInt(parts[1], 10) - 1; // 0-based
+      const day = parts[2];
+
+      const monthNameUrdu = urduMonths[monthIndex] || parts[1];
+
+      // Display multiple formats
+      output.innerHTML = `
+        <strong>:</strong> ${day} ${monthNameUrdu} ${year} <br/>
+        <strong>Year:</strong> ${year} &nbsp; <strong>Month:</strong> ${monthIndex + 1} &nbsp; <strong>Day:</strong> ${day}
+      `;
+    }
+
+    // Update when user changes date
+    dateInput.addEventListener('input', (e) => {
+      displayDate(e.target.value);
+    });
+
+    // Clear button
+    clearBtn.addEventListener('click', () => {
+      dateInput.value = '';
+      displayDate('');
+      dateInput.focus();
+    });
+
+    

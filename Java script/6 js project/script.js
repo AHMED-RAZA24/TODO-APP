@@ -1,0 +1,3 @@
+alert("Result \n The value of a is: 10 \n ............................. \n \n The value of++a is: 11 \n Now the value of a is: 11 \n \n \n The value of++a is: 11 \n Now the value of a is: 12 \n \n \n The value of++a is: 11 \n Now the value of a is: 11 \n \n \n The value of++a is: 11 \n Now the value of a is: 10")
+alert("a is ?? \n b is ?? \n Result is ??")
+alert("Subject Total Marks Obtained Marks Percentage \nEnglish 100            54                 54%        \nMath    100            54                 54%        \nurdu    100            54                 54%        \n                    300                 156                52%") 

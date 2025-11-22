@@ -1,0 +1,5 @@
+alert ("Error! please enter a valid password")
+alert ("Welcome to js land... \n Happy Codding")
+alert ("Welcome to js land")
+alert ("Prevent this page from additional dialogs")
+alert ("Hello... I can run JS through my web browsers console")

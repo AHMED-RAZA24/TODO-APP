@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Namaz API</title>
+</head>
+<body>
+    <form onsubmit="NamazTime(event)">
+        <h1>Please enter a country name</h1>
+        <input type="text" placeholder="Country name" required id="country">
+
+        <h1>Please enter a city name</h1>
+        <input type="text" placeholder="City name" required id="city">
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div class="result"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

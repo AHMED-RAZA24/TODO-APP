@@ -1,0 +1,109 @@
+input {
+    width: 90%;
+    padding: 13px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: linear-gradient(90deg,#c29b2c,#ffdf77,#d4af37) !important;
+    text-align: center;
+    font-size: 16px;
+    color: #111;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(212,175,55,0.6);
+    transition: .3s;
+}
+
+input::placeholder {
+    color: #4b3a05;
+    font-weight: 500;
+}
+
+input:focus {
+    box-shadow: 0 0 20px rgba(255, 221, 95, 1);
+    transform: scale(1.03);
+}
+
+
+body {
+    background: 
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
+    url("backgroundiamge.jpg");
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #f5d46b;
+    backdrop-filter: blur(2px);
+}
+
+form {
+    background: rgba(0, 0, 0, 0.75);
+    padding: 28px;
+    border-radius: 18px;
+    width: 360px;
+    text-align: center;
+    border: 2px solid #d4af37;
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.8);
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+form h1 {
+    font-size: 20px;
+    margin: 12px 0;
+    color: #ffeb98;
+    text-shadow: 0 0 10px #d4af37;
+}
+
+input {
+    width: 90%;
+    padding: 13px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #c29b2c;
+    background: rgba(255, 255, 255, 0.95);
+    text-align: center;
+    font-size: 16px;
+    color: #111;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 12px;
+    border-radius: 10px;
+    background: linear-gradient(90deg,#c29b2c,#ffdf77,#d4af37);
+    border: none;
+    color: #111;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 0 15px rgba(212,175,55,0.8);
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 30px rgba(255, 221, 95, 1);
+}
+
+.result {
+    margin-top: 30px;
+    width: 360px;
+    padding: 22px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 18px;
+    border: 2px solid #d4af37;
+    box-shadow: 0 0 20px rgba(212,175,55,0.85);
+    font-size: 19px;
+    line-height: 1.7;
+    color: #fff8cd;
+    backdrop-filter: blur(10px);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}

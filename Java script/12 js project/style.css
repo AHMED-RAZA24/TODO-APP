@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0077ff, #00d4ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+form {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+input {
+    padding: 10px 15px;
+    width: 250px;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 18px;
+    border: none;
+    font-size: 17px;
+    background: #0047ab;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #002f7a;
+}
+
+/* Weather Result Box */
+.weatherapi {
+    width: 330px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+.weatherapi img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+.weatherapi h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.weatherapi p {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.weatherapi b {
+    color: #ffea00;
+}
